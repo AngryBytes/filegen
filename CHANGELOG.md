@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.3
+
+### PHP support
+
+- Added support for PHP `8.6`.
+
 ## 0.5.2
 
 - Compatible with Symfony 6, 7 and 8.
